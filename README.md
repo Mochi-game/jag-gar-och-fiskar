@@ -1,2 +1,3 @@
 # jag-gar-och-fiskar
-Fiskar och kan prata med andra
+Man går och Fiskar och kan prata med andra
+Det går rykten om att Per G kommer hit ibland
